@@ -19,6 +19,7 @@ jobs:
             mingw-w64-ucrt-x86_64-SDL_image
             mingw-w64-ucrt-x86_64-freeglut
             mingw-w64-ucrt-x86_64-SDL2
+            mingw-w64-ucrt-x86_64-SDL3
             zip
 
       - shell: msys2 {0}
@@ -35,6 +36,7 @@ jobs:
             [ -f "$dll" ] && cp "$dll" ../out/
           done
           cp /ucrt64/bin/SDL2.dll ../out/ 2>/dev/null || true
+          cp /ucrt64/bin/SDL3.dll ../out/ 2>/dev/null || true
           ls ../out
           cd ..
           zip -r ichor-win.zip out
