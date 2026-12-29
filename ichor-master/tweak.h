@@ -3,7 +3,7 @@
 
 #ifdef WIN32
 #  include <windows.h>
-#  include <glut.h>
+#  include <GL/glut.h>
 #else 
 #  include <GL/glut.h>
 #endif
