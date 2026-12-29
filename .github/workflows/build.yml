@@ -19,7 +19,7 @@ jobs:
             mingw-w64-ucrt-x86_64-SDL_image
             mingw-w64-ucrt-x86_64-freeglut
             mingw-w64-ucrt-x86_64-SDL2
-            mingw-w64-ucrt-x86_64-SDL3
+            mingw-w64-ucrt-x86_64-sdl3
             zip
 
       - shell: msys2 {0}
