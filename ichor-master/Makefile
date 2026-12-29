@@ -9,5 +9,6 @@ CXXFLAGS = -O2 `sdl-config --cflags` -DNDEBUG
 LDLIBS = `sdl-config --libs` -lSDL_ttf -lSDL_image -lopengl32 -lglu32 -lfreeglut
 
 ichor: $(HFILES) $(CXXFILES)
-	g++ -o $@ $(CXXFLAGS) $(LDLIBS) $(CXXFILES)
+	g++ -o ichor -O2 -DNDEBUG `sdl-config --cflags` drawing.cc DuelMode.cc GalagaMode.cc HighScoreMode.cc main.cc Menu.cc Texture.cc util.cc `sdl-config --libs` -lSDL_ttf -lSDL_image -lopengl32 -lglu32 -lfreeglut
+
 	
