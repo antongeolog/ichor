@@ -27,11 +27,7 @@ jobs:
           cd ichor-master
           make
           mkdir -p ../out
-          cp ichor.exe ../out/
-          cp -r data ../out/ 2>/dev/null || true
-          cp -r images ../out/ 2>/dev/null || true
-          cp -r sounds ../out/ 2>/dev/null || true
-          cp -r fonts ../out/ 2>/dev/null || true
+          cp -r . ../out/
           ldd ichor.exe | awk '/ucrt64|mingw64/ {print $3}' | sort -u | while read dll; do
             [ -f "$dll" ] && cp "$dll" ../out/
           done
@@ -40,6 +36,7 @@ jobs:
           ls ../out
           cd ..
           zip -r ichor-win.zip out
+
 
       - uses: actions/upload-artifact@v4
         with:
